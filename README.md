@@ -1,8 +1,4 @@
-# VIPhoneApp is a Vise plugin that lets you create apps completly easy and this requires
-# Vise from https://github.com/letilav0/VISE/releases/
-# and I do not know which version you require but i would just use the newest one always.
-# The version of Vise also matters depending on what app youre trying to make
-# since Vise gets new functions every update so yeah have fun.
+# VIPhoneApp is a Vise plugin that lets you create apps completly easy and this requires Vise from https://github.com/letilav0/VISE/releases/ and I do not know which version you require but i would just use the newest one always. The version of Vise also matters depending on what app youre trying to make since Vise gets new functions every update so yeah have fun.
 # VISE phone app example
 
 A complete, minimal GTA VI phone app written in Luau for VISE (VI Script Extender),
