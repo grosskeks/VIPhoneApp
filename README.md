@@ -1,3 +1,4 @@
+# Notice! : If somebody uses my example script for Vise please mention me in the description would be very cool :D
 # VISE phone app example
 
 A complete, minimal GTA VI phone app written in Luau for VISE (VI Script Extender),
