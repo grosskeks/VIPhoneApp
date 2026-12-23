@@ -1,8 +1,12 @@
-# VIPhoneApp is a Vise plugin that lets you create apps completly easy and this requires Vise from https://github.com/letilav0/VISE/releases/ and I do not know which version you require but i would just use the newest one always. The version of Vise also matters depending on what app youre trying to make since Vise gets new functions every update so yeah have fun.
 # VISE phone app example
 
 A complete, minimal GTA VI phone app written in Luau for VISE (VI Script Extender),
 running under the VODKA / larp emulator (build 1.0.2.1).
+
+VIPhoneApp is a VISE plugin that makes creating phone apps easy. It requires VISE
+from https://github.com/letilav0/VISE/releases/ - I'd just use the newest version
+always. VISE gets new functions every update, so the version also matters
+depending on what app you're trying to make. Have fun.
 
 The app is a tile on the iFruit home screen. Pressing it opens a real phone
 screen, and the app's own UI is drawn **on the handset in the player's hand** -
@@ -16,8 +20,8 @@ Files:
 | `README.md` | This guide |
 
 The example installs as a flat script: copy `example_phone_app.luau` into
-`<game>\scripts\` and VISE's script watcher loads it (hot reload included).
-Its icon goes in `<game>\scripts\media\example_phone.png` (any 128x128 PNG;
+`<port>\scripts\` and VISE's script watcher loads it (hot reload included).
+Its icon goes in `<port>\scripts\media\example_phone.png` (any 128x128 PNG;
 the icon is optional).
 
 ---
@@ -158,7 +162,7 @@ vise.input.pad_just_pressed("A")     -- controller
 
 ## Make your own app
 
-1. **Copy** `example_phone_app.luau` to `<game>\scripts\my_app.luau`. Storage is
+1. **Copy** `example_phone_app.luau` to `<port>\scripts\my_app.luau`. Storage is
    kept per file name, so a copy starts fresh.
 2. **Change the identity:** `APP_ID` (any unique string), `APP_LABEL` (the tile
    caption), `ICON_PATH`, and the icon picture name in `add_app`.
@@ -220,7 +224,7 @@ and 8 unload handlers per script, and at most 64 scripts.
 Paste this into any AI chat, with the example script or this README attached:
 
 > Build a VISE phone app for GTA VI 1.0.2.1 (VODKA emulator) in Luau, as one
-> script in `<game>\scripts\`. Use the render-target technique: register the
+> script in `<port>\scripts\`. Use the render-target technique: register the
 > tile with `vise.gameui.phone.app_add(id, label, icon, 0xA4FEB6F7)`, watch the
 > phone's UIEVENTS channel `0xC44A10D7`, and while our screen is open draw into
 > a 690x1206 render target (`HUD::SET_TEXT_RENDER_ID` + `require("ui_kit_draw")`)
