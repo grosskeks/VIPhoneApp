@@ -1,4 +1,4 @@
-CC BY 4.0 grosskeks
+VISE App Template by grosskeks (CC BY 4.0).
 # VISE phone app example
 
 A complete GTA VI phone app written in Luau for VISE (VI Script Extender),
