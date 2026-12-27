@@ -1,3 +1,4 @@
+CC BY 4.0 grosskeks
 # VISE phone app example
 
 A complete GTA VI phone app written in Luau for VISE (VI Script Extender),
@@ -15,8 +16,6 @@ scripts\lib\phone_glyphs.luau       font metrics for the drawn text
 scripts\media\example.png           tile icon
 scripts\media\phone_glyphs.png      font atlas picture
 scripts\media\phone_px.png          8x8 sprite tile
-scripts\serpent.luau               a full snake game on the same skeleton
-scripts\media\serpent*.png          serpent board/head/apple pictures + tile icon
 ```
 
 No other files are needed — example, pool, glyphs, and icon ship together.
@@ -39,7 +38,6 @@ Files:
 | `scripts\example.luau` | The whole app — **the baseplate** (clone it per app) |
 | `scripts\lib\phone_clone_pool.luau` | Stock-screen allocator (queue, catalog, claims) |
 | `scripts\lib\phone_glyphs.luau` | Font metrics for the in-handset text |
-| `scripts\serpent.luau` | Second reference app: a full snake game on the same skeleton |
 | `scripts\media\example.png` | The example tile icon |
 | `scripts\media\phone_glyphs.png` | Font atlas picture |
 | `scripts\media\phone_px.png` | 8×8 sprite tile used for all rectangles |
