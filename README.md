@@ -1,4 +1,7 @@
 VISE App Template by grosskeks (CC BY 4.0).
+What does this mean? ⬆️ It means if youre planning on using this mod to create your own,
+Then PLEASE CREDIT ME. Something like "App made with VIPhoneApp by Grosskeks" Is really enough.
+I dont expect anything more please im new to creating mods and shi.
 # VISE phone app example
 
 A complete GTA VI phone app written in Luau for VISE (VI Script Extender),
